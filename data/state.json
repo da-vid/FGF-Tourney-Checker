@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:53:31.999Z",
+  "generatedAt": "2026-12-27T18:53:40.109Z",
   "baselineEstablished": true,
   "tournaments": [
     {
@@ -19,12 +19,12 @@
       "outcome": "success",
       "teams": [],
       "pendingRemovals": [],
-      "checkedAt": "2026-12-26T18:53:31.973Z",
-      "lastSuccessfulCheck": "2026-12-26T18:53:31.973Z",
+      "checkedAt": "2026-12-27T18:53:40.011Z",
+      "lastSuccessfulCheck": "2026-12-27T18:53:40.011Z",
       "officialName": "STOCKTON 12U 02/20/2027 02/21/2027 12U CA Western",
       "registrationState": "unknown",
       "registrationStatus": "Published by PGF; registration not yet open",
-      "registrationObservedAt": "2026-12-26T18:53:31.973Z"
+      "registrationObservedAt": "2026-12-27T18:53:40.011Z"
     },
     {
       "id": "pgf-stockton-qualifier-2027-04",
@@ -43,12 +43,12 @@
       "outcome": "success",
       "teams": [],
       "pendingRemovals": [],
-      "checkedAt": "2026-12-26T18:53:31.953Z",
-      "lastSuccessfulCheck": "2026-12-26T18:53:31.953Z",
+      "checkedAt": "2026-12-27T18:53:40.067Z",
+      "lastSuccessfulCheck": "2026-12-27T18:53:40.067Z",
       "officialName": "STOCKTON 12U 04/24/2027 04/25/2027 12U CA Western",
       "registrationState": "unknown",
       "registrationStatus": "Published by PGF; registration not yet open",
-      "registrationObservedAt": "2026-12-26T18:53:31.953Z"
+      "registrationObservedAt": "2026-12-27T18:53:40.067Z"
     }
   ],
   "changes": [
