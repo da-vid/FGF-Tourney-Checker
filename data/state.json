@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:57:09.031Z",
+  "generatedAt": "2027-01-01T21:21:46.355Z",
   "baselineEstablished": true,
   "tournaments": [
     {
@@ -19,12 +19,13 @@
       "outcome": "success",
       "teams": [],
       "pendingRemovals": [],
-      "checkedAt": "2026-12-31T20:57:08.995Z",
-      "lastSuccessfulCheck": "2026-12-31T20:57:08.995Z",
+      "checkedAt": "2027-01-01T21:21:46.329Z",
+      "lastSuccessfulCheck": "2027-01-01T21:21:46.329Z",
       "officialName": "STOCKTON 12U 02/20/2027 02/21/2027 12U CA Western",
-      "registrationState": "unknown",
-      "registrationStatus": "Published by PGF; registration not yet open",
-      "registrationObservedAt": "2026-12-31T20:57:08.995Z"
+      "registrationState": "open",
+      "registrationStatus": "Registration open",
+      "registrationObservedAt": "2027-01-01T21:21:46.329Z",
+      "registrationUrl": "http://app.premiergirlsfastpitch.com/www.premiergirlsfastpitch.com/sam/registration/login.php?regEventID=MTQzOTk5MQ==&regPathPrefix=bonzi_league"
     },
     {
       "id": "pgf-stockton-qualifier-2027-04",
@@ -43,15 +44,30 @@
       "outcome": "success",
       "teams": [],
       "pendingRemovals": [],
-      "checkedAt": "2026-12-31T20:57:08.937Z",
-      "lastSuccessfulCheck": "2026-12-31T20:57:08.937Z",
+      "checkedAt": "2027-01-01T21:21:46.321Z",
+      "lastSuccessfulCheck": "2027-01-01T21:21:46.321Z",
       "officialName": "STOCKTON 12U 04/24/2027 04/25/2027 12U CA Western",
-      "registrationState": "unknown",
-      "registrationStatus": "Published by PGF; registration not yet open",
-      "registrationObservedAt": "2026-12-31T20:57:08.937Z"
+      "registrationState": "open",
+      "registrationStatus": "Registration open",
+      "registrationObservedAt": "2027-01-01T21:21:46.321Z",
+      "registrationUrl": "http://app.premiergirlsfastpitch.com/www.premiergirlsfastpitch.com/sam/registration/login.php?regEventID=MTQ0MDAzMQ==&regPathPrefix=bonzi_league"
     }
   ],
   "changes": [
+    {
+      "id": "2027-01-01t21-21-46-321z-pgf-stockton-qualifier-2027-04-registration-status-changed-event",
+      "tournamentId": "pgf-stockton-qualifier-2027-04",
+      "occurredAt": "2027-01-01T21:21:46.321Z",
+      "type": "registration_status_changed",
+      "detail": "Registration changed from unknown to open."
+    },
+    {
+      "id": "2027-01-01t21-21-46-329z-pgf-stockton-qualifier-2027-02-registration-status-changed-event",
+      "tournamentId": "pgf-stockton-qualifier-2027-02",
+      "occurredAt": "2027-01-01T21:21:46.329Z",
+      "type": "registration_status_changed",
+      "detail": "Registration changed from unknown to open."
+    },
     {
       "id": "2026-11-19t22-10-39-529z-ast-turkey-bash-2026-salinas-team-removed-nevada-national-2014-glensor",
       "tournamentId": "ast-turkey-bash-2026-salinas",
